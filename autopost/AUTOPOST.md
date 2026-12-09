@@ -21,7 +21,8 @@ Branch `site` di repo ini adalah sumber situs; setiap push ke `site` otomatis di
 - Bahasa Indonesia yang wajar, untuk pembeli dan tukang. Minimal 700 kata isi (skrip menolak di bawah 600).
 - Satu artikel = satu sudut pandang yang jelas berbeda dari halaman yang sudah ada. Sebelum menulis, baca daftar
   halaman di `site/sitemap.xml` dan judul `<h1>` halaman yang mirip. Jika judul antrean pada dasarnya sama dengan
-  halaman yang sudah ada, tandai `"status": "lewati"` dengan alasan singkat di `catatan`, lalu ambil judul berikutnya.
+  halaman yang sudah ada (atau dengan artikel yang sudah terbit dari antrean), tandai `"status": "lewati"` dengan
+  alasan singkat di `catatan`, lalu ambil judul berikutnya. Banyak judul di antrean mirip satu sama lain; lewati yang mengulang.
 - Jangan mengarang: tidak ada testimoni, ulasan, jumlah proyek, nama klien, sertifikat, hasil uji lab, rating, atau
   klaim "termurah/terbaik/terpercaya/bersertifikat SNI". Bata Cap GT tidak punya hasil uji SNI yang dipublikasikan.
 - Angka umum di luar fakta usaha (campuran adukan, upah, harga semen, dll.) disebut sebagai kisaran/praktik umum,
@@ -40,7 +41,8 @@ Repo: `fachrizalabdullah/BATA-MERAH-CAP-GT`, branch `site`. Pakai alat konektor 
    Untuk `site/img/`, cukup buat file kosong dengan nama yang sama (skrip hanya mengecek namanya).
    Jika folder `site/` belum ada di branch, berarti salinan awal situs belum dibuat: laporkan dan berhenti.
 2. Hitung jumlah artikel (lihat Jadwal). Ambil judul teratas dengan `"status": "antre"` dari file antrean berurutan
-   `autopost/queue-1.json`, lalu `queue-2.json`, `queue-3.json`, `queue-4.json`.
+   `autopost/queue-1.json`, lalu `queue-2.json`, `queue-3.json`, `queue-4.json`, `queue-5.json`, `queue-6.json`
+   (total 1.173 judul). Buka file berikutnya hanya jika file sebelumnya sudah tidak punya judul berstatus "antre".
 3. Untuk setiap judul: pilih 1–3 halaman `related` (termasuk `link_to` dari antrean) dan ambil juga file
    `site/<halaman>/index.html`-nya. Tulis `spec.json` (format ada di kepala `new_article.py`); slug dibuat dari judul
    (huruf kecil, tanda minus, maks ±6 kata). Jalankan `python3 autopost/tools/new_article.py spec.json --date YYYY-MM-DD`.
