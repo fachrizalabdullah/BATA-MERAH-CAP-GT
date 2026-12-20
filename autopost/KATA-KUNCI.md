@@ -4,33 +4,72 @@ Dibaca setiap sesi terjadwal bersama `AUTOPOST.md`. Tujuannya agar setiap artike
 pencarian Google yang jelas dan tidak berebut peringkat dengan halaman lain di situs ini.
 
 ## Aturan pakai
-1. Setiap artikel punya **satu kata kunci utama** (frasa yang diketik orang di Google, huruf kecil, mis.
-   `upah pasang bata merah per m2`). Pilih dari kelompok di bawah, atau turunannya yang lebih panjang (*long-tail*)
-   yang sesuai dengan judul antrean.
-2. Kata kunci utama tidak boleh sama dengan kata kunci halaman yang sudah ada (tabel "Sudah dipakai" di bawah dan
-   kolom `kata_kunci` di file antrean yang berstatus `terbit`). Jika judul antrean hanya cocok dengan kata kunci yang
-   sudah dipakai, tandai `lewati`.
+1. Semua kata kunci **harus berhubungan dengan bata merah** dan **tidak memakai kata "batu"** (ketentuan pemilik,
+   21 Des 2026). Pakai "bata merah" atau "bata".
+2. Setiap artikel punya satu kata kunci utama: `kata_kunci` pada item antrean (diambil dari daftar di bawah). Boleh
+   dipakai dalam bentuk turunan yang lebih spesifik sesuai judul (*long-tail*), mis. "kebutuhan bata merah pagar 20 m".
 3. Kata kunci utama wajib muncul di `<title>`, `<h1>`, meta description, kalimat pertama `intro`, dan minimal satu
    `<h2>`. Tulis wajar, jangan diulang-ulang secara paksa.
-4. Simpan kata kunci utama di item antrean sebagai `"kata_kunci": "..."` dan cantumkan di `LOG.md`.
-5. Bila dalam satu gelombang masih ada pilihan, dahulukan kelompok berprioritas **Tinggi** (pencari yang siap membeli).
+4. Jangan menyasar kata kunci yang sama persis dengan halaman di tabel "Sudah dipakai"; ambil sudut yang lebih spesifik.
+5. Simpan kata kunci yang dipakai di item antrean (`"kata_kunci"`) dan cantumkan di `LOG.md`.
 
-## Kelompok kata kunci
+## Daftar kata kunci dari pemilik
 
-| # | Kelompok | Prioritas | Contoh kata kunci (turunan boleh) |
-| --- | --- | --- | --- |
-| 1 | Harga dan biaya | Tinggi | harga bata merah per pcs, harga bata merah per 1000, harga bata merah 2026, harga bata merah press, harga bata merah jakarta, harga bata merah depok, harga bata merah tangerang, harga bata merah bekasi, harga bata merah murah, ongkos kirim bata merah, anggaran bata merah rumah, rab dinding bata merah |
-| 2 | Pabrik, jual, beli | Tinggi | pabrik bata merah bogor, pabrik bata merah terdekat, jual bata merah bogor, supplier bata merah, distributor bata merah, agen bata merah, beli bata merah partai besar, bata merah untuk kontraktor, bata merah untuk developer perumahan, pesan bata merah lewat whatsapp |
-| 3 | Hitung kebutuhan | Tinggi | 1 m2 berapa bata merah, 1000 bata merah jadi berapa m2, 1 truk bata merah isi berapa, kebutuhan bata merah rumah tipe 70, kebutuhan bata merah rumah 2 lantai, cara menghitung bata merah dari denah, kebutuhan bata dinding satu bata, cadangan bata pecah |
-| 4 | Pemasangan dan tukang | Sedang | upah pasang bata merah per m2, adukan bata merah 1:4, campuran semen pasir pasangan bata, pola pasangan bata merah, cara membasahi bata merah, kolom praktis dan dinding bata, tinggi pasangan bata per hari, alat pasang bata |
-| 5 | Masalah dinding bata | Sedang | dinding bata merah retak, dinding bata rembes, dinding bata lembap, dinding bata berjamur, kapur putih pada bata (efloresensi), plester mengelupas, dinding bata miring |
-| 6 | Ukuran, jenis, mutu | Sedang | ukuran bata merah standar sni, berat bata merah per pcs, bata merah pejal dan berlubang, jenis bata merah, bata merah matang dan mentah, daya serap air bata merah, bata merah tahan api |
-| 7 | Perbandingan bahan | Sedang | bata merah vs batako, bata merah vs bata ringan, lebih murah bata merah atau hebel, bata merah atau batako untuk pagar |
-| 8 | Bata ekspos dan desain | Rendah | dinding bata merah ekspos, bata ekspos interior, cara finishing bata ekspos, cat dinding bata merah, pagar bata merah ekspos, fasad rumah bata merah, taman bata merah |
-| 9 | Pengetahuan umum | Rendah | bahan pembuat bata merah, cara membuat bata merah, proses pembakaran bata merah, kenapa bata merah berwarna merah, umur dinding bata merah |
+**Variasi sebutan**
+- harga bata merah per biji, harga bata merah 1 rit
+- 1 rit bata merah isi berapa
+- harga bata press per pcs, bata press tanah liat
+- bata merah jumbo, harga bata jumbo
+- bata merah bakar, bata tanah liat bakar
+- bata ekspos, harga bata ekspos
 
-Catatan: daftar ini disusun dari pola pencarian pembeli bahan bangunan, bukan dari data volume pencarian.
-Setelah artikel berjalan sebulan, cek **Search Console > Performa > Kueri** dan tambahkan kueri yang muncul ke tabel ini.
+**Pembelian dan pengiriman**
+- jual bata merah dekat saya, toko bata merah terdekat
+- agen bata merah jakarta
+- pengiriman bata merah, ongkos kirim bata merah per truk
+- beli bata merah online
+- bata merah partai besar untuk proyek
+
+**Hitungan**
+- 1 m2 dinding butuh berapa bata merah
+- 1 kubik bata merah isi berapa
+- kebutuhan bata merah rumah tipe 21, 54, 70
+- kebutuhan bata merah pagar 1 meter
+- kebutuhan semen dan pasir untuk pasangan bata merah per m2
+
+**Pemasangan**
+- cara memasang bata merah yang benar
+- adukan pasangan bata merah 1:4 dan 1:6
+- upah pasang bata merah per m2, upah tukang pasang bata per hari
+- cara plester dinding bata merah
+- pola susunan bata merah
+- dinding setengah bata dan satu bata
+
+**Mutu dan jenis**
+- ciri bata merah yang bagus
+- jenis bata merah untuk rumah
+- ukuran bata merah standar sni
+- berat bata merah per biji
+- bata merah pejal dan berlubang
+- bata merah tahan gempa
+
+**Perbandingan**
+- bata merah vs batako
+- lebih kuat bata merah atau hebel
+- lebih murah bata merah atau batako
+
+**Masalah dinding**
+- dinding bata merah retak, dinding bata merah lembap
+- dinding bata merah rembes saat hujan
+- bata merah berjamur, berlumut, atau berkapur putih
+
+**Desain**
+- dinding bata ekspos interior dan eksterior
+- pagar bata ekspos, fasad rumah bata merah
+- cara finishing bata ekspos, coating bata ekspos
+
+Setelah artikel berjalan sebulan, cek **Search Console > Performa > Kueri** untuk melihat kueri yang benar-benar
+mendatangkan pengunjung.
 
 ## Sudah dipakai (jangan ditargetkan lagi sebagai kata kunci utama)
 
@@ -55,7 +94,7 @@ Setelah artikel berjalan sebulan, cek **Search Console > Performa > Kueri** dan 
 | /bata-merah-vs-hebel/ | bata merah vs hebel |
 | /kelebihan-kekurangan-bata-merah/ | kelebihan dan kekurangan bata merah |
 | /apa-itu-bata-merah/ | apa itu bata merah |
-| /batu-bata-dan-bata-merah-istilah/ | batu bata dan bata merah |
+| /batu-bata-dan-bata-merah-istilah/ | istilah bata merah (halaman lama, terbit sebelum larangan kata "batu") |
 | /sejarah-singkat-bata-merah/ | sejarah bata merah |
 | /bata-merah-leuwiliang/ | bata merah leuwiliang, pabrik bata merah leuwiliang |
 | /cara-memilih-pabrik-bata-merah-bogor/ | cara memilih pabrik bata merah |

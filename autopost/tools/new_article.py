@@ -25,6 +25,7 @@ import datetime, html, json, os, re, sys
 SITE = "site"
 BASE = "https://batamerahcapgt.pages.dev"
 TPL_SLUG = "ciri-bata-merah-berkualitas"
+MAX_BACA_JUGA = 8  # batas tautan "Baca juga" per halaman lama
 CLOSE = ('<p>Butuh bata untuk proyek Anda? Lihat <a href="../harga-bata-merah-bogor/">harga bata merah terbaru</a> '
          'atau hitung dulu dengan <a href="../#hitung">kalkulator bata</a>.</p>')
 LD = re.compile(r'<script type="application/ld\+json">([\s\S]*?)</script>\n?')
@@ -65,8 +66,12 @@ def main():
     if not (3 <= len(s["faq"]) <= 6):
         fail("faq harus 3-6 pasang")
     words = len(text(s["body_html"]).split())
-    if words < 600:
-        fail(f"isi terlalu pendek ({words} kata, minimal 600)")
+    if words < 1000:
+        fail(f"isi terlalu pendek ({words} kata, minimal 1000)")
+    semua = " ".join([s["title"], s["headline"], s["description"], s["crumb"], s["h1"], s["intro"], s["alt"],
+                      s["card_desc"], s["body_html"]] + [q + " " + a for q, a in s["faq"]])
+    if re.search(r"\bbatu\b", html.unescape(re.sub(r"<[^>]+>", " ", semua)), re.I):
+        fail('kata "batu" tidak boleh dipakai (pakai "bata merah" atau "bata")')
     url = f"{BASE}/{slug}/"
     tpl = rd(f"{TPL_SLUG}/index.html")
     tpl_ld = [json.loads(m) for m in LD.findall(tpl)]
@@ -135,6 +140,8 @@ def main():
             continue
         ph = rd(p)
         if f"../{slug}/" in ph or "<h2>Pertanyaan umum</h2>" not in ph:
+            continue
+        if ph.count("<p>Baca juga: ") >= MAX_BACA_JUGA:
             continue
         link = f'<p>Baca juga: <a href="../{slug}/">{E(s["headline"], quote=False)}</a>.</p>'
         ph = ph.replace("<h2>Pertanyaan umum</h2>", link + "<h2>Pertanyaan umum</h2>", 1)
