@@ -10,8 +10,10 @@ Branch `site` di repo ini adalah sumber situs; setiap push ke `site` otomatis di
   tersisa saja dan laporkan.
 
 ## Antrean
-- Antrean aktif: `autopost/antrean-01.json` sampai `autopost/antrean-15.json` (3.000 judul, 200 per file). Ambil judul
-  berstatus "antre" sesuai urutan id, dari file bernomor terkecil yang masih punya judul "antre".
+- Antrean aktif: `autopost/antrean-01.json` sampai `autopost/antrean-15.json`. Ambil judul berstatus "antre" sesuai
+  **urutan baris di file, dari atas ke bawah** (bukan urutan id), dari file bernomor terkecil yang masih punya judul "antre".
+- **Kata kunci pembeli didahulukan** (ketetapan pemilik, 25 Des 2026): `antrean-01.json` berisi 80 judul bertanda
+  `"prioritas": "pembeli"`, dibagi 8 gelombang (`"gelombang"` 1–8). Terbitkan semuanya sebelum judul lain.
 - Setiap item sudah membawa `kata_kunci` (kata kunci utama dari daftar pemilik), `kelompok`, dan `link_to`.
 - `autopost/queue-1.json` s.d. `queue-6.json` adalah antrean lama (arsip). Jangan diambil lagi; hanya dipakai untuk
   melihat judul yang sudah terbit.
@@ -36,6 +38,18 @@ Branch `site` di repo ini adalah sumber situs; setiap push ke `site` otomatis di
 - **Kata "batu" dilarang** di mana pun dalam artikel baru (judul, h1, deskripsi, isi, FAQ, alt gambar). Pakai
   "bata merah" atau "bata". Skrip menolak artikel yang mengandung kata itu.
 - Simpan kata kunci yang dipakai di item antrean (`"kata_kunci"`) dan tulis di `LOG.md`.
+
+## Artikel prioritas pembeli (`"prioritas": "pembeli"`)
+- Pembacanya sudah berniat membeli. Paragraf pertama langsung menjawab pencariannya (harga, jumlah, lokasi, cara pesan),
+  baru penjelasan rinci.
+- Halaman `link_to` adalah halaman utama untuk kelompok kata kunci itu. Artikel membahas pertanyaan yang lebih khusus dan
+  menautkan ke halaman itu di paragraf awal, dengan teks tautan yang memuat kata kuncinya. Jangan mengulang isi halaman itu.
+- Tulis nama wilayah hanya bila isinya memang berkaitan (jarak, ongkir, akses truk). Jangan mengaku punya cabang, agen,
+  gudang, atau toko di luar pabrik Leuwiliang, dan jangan menyebut Cap GT sebagai "agen Jakarta".
+- Judul tentang pembelian di bawah 6.000 pcs, bata jumbo, atau terakota: jelaskan jujur bahwa minimal order Cap GT
+  6.000 pcs dan hanya menjual bata press 20 × 10 × 5 cm, lalu beri jalan keluarnya.
+- Ongkos kirim, isi muatan truk, dan cara bayar Cap GT belum ditetapkan di file ini: tulis sebagai praktik umum dan
+  arahkan konfirmasi lewat WhatsApp.
 
 ## Aturan isi (wajib)
 - Tujuan setiap artikel: pembaca benar-benar mendapat ilmu yang bisa langsung dipakai, lalu yakin memesan bata
@@ -77,7 +91,7 @@ ke `site` (langkah 6). Bila git tidak tersedia, pakai alat konektor GitHub (`get
 1. Baca file ini, `autopost/KATA-KUNCI.md`, file antrean aktif, `site/sitemap.xml`, `site/llms.txt`,
    `site/panduan/index.html`, satu-dua artikel yang sudah ada sebagai contoh gaya, daftar `site/img/`, dan kepala
    `autopost/tools/new_article.py` (format spec).
-2. Ambil 10 judul "antre" teratas sesuai urutan (lewati yang mengulang, lihat aturan isi).
+2. Ambil 10 judul "antre" teratas sesuai urutan baris di file antrean (lewati yang mengulang, lihat aturan isi).
 3. Untuk setiap judul: pilih 1–3 halaman `related` (termasuk `link_to`). Tulis `spec.json` (format di kepala
    `new_article.py`); slug dari judul (huruf kecil, tanda minus, maks ±7 kata, tanpa kata "batu"). Jalankan
    `python3 autopost/tools/new_article.py spec.json --date YYYY-MM-DD` dari akar repo. Bila gagal, perbaiki spec dan ulangi.

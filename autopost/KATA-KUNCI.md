@@ -13,6 +13,28 @@ pencarian Google yang jelas dan tidak berebut peringkat dengan halaman lain di s
 4. Jangan menyasar kata kunci yang sama persis dengan halaman di tabel "Sudah dipakai"; ambil sudut yang lebih spesifik.
 5. Simpan kata kunci yang dipakai di item antrean (`"kata_kunci"`) dan cantumkan di `LOG.md`.
 
+## Prioritas: kata kunci pembeli (ketetapan pemilik, 25 Des 2026)
+
+Dasarnya kata pencarian yang benar-benar menampilkan profil Google Bisnis (Jul–Des 2026) dan website di Search Console:
+bata merah terdekat, pabrik bata merah terdekat, pabrik bata merah, jual bata merah di bogor, bata merah di bogor,
+bata merah press, bata press, bata press merah, bata press vs bata merah, jual bata terakota terdekat.
+
+Satu kelompok kata kunci punya satu halaman utama. Artikel lain mendukung halaman itu, tidak menyainginya.
+
+| Niat pembeli | Kata kunci | Halaman utama |
+| --- | --- | --- |
+| Beli di Bogor | jual bata merah di bogor, jual bata merah bogor | / (beranda) |
+| Beli di Bogor | bata merah di bogor, bata merah bogor, produsen bata merah bogor | /bata-merah-bogor/ |
+| Cari yang dekat | bata merah terdekat, jual bata merah terdekat, toko bata merah terdekat, jual bata merah dekat saya | /jual-bata-merah-dekat-saya/ |
+| Cari pabrik | pabrik bata merah terdekat, pabrik bata merah bogor, pabrik bata merah leuwiliang | /bata-merah-leuwiliang/ |
+| Produk | bata merah press, bata press, bata press merah, jual bata press | /bata-merah-press/ |
+| Harga | harga bata merah bogor, harga bata merah per biji | /harga-bata-merah-bogor/ |
+| Harga kirim | harga bata merah per truk, harga bata merah 1 rit, ongkos kirim bata merah | /harga-bata-merah-per-truk/ |
+| Cara beli | beli bata merah langsung dari pabrik, bata merah partai besar | /cara-membeli-bata-merah-dari-pabrik/ |
+| Wilayah | jual bata merah jakarta, depok, tangerang, bekasi, cibinong | halaman wilayah masing-masing |
+
+80 judul pendukungnya ada di `antrean-01.json`.
+
 ## Daftar kata kunci dari pemilik
 
 **Variasi sebutan**
@@ -75,8 +97,8 @@ mendatangkan pengunjung.
 
 | Halaman | Kata kunci utama |
 | --- | --- |
-| / (beranda) | jual bata merah bogor |
-| /bata-merah-bogor/ | bata merah bogor, pabrik bata merah bogor |
+| / (beranda) | jual bata merah di bogor, jual bata merah bogor |
+| /bata-merah-bogor/ | bata merah di bogor, bata merah bogor |
 | /harga-bata-merah-bogor/ | harga bata merah bogor |
 | /harga-bata-merah-per-truk/ | harga bata merah per truk, harga bata merah per 1000 biji |
 | /harga-bata-merah-per-kubik/ | harga bata merah per kubik |
@@ -87,7 +109,7 @@ mendatangkan pengunjung.
 | /kebutuhan-bata-merah-untuk-pagar/ | kebutuhan bata merah untuk pagar |
 | /minimal-order-6000-pcs-cukup-berapa-m2/ | 6000 bata merah berapa m2 |
 | /ukuran-bata-merah/ | ukuran bata merah |
-| /bata-merah-press/ | bata merah press |
+| /bata-merah-press/ | bata merah press, bata press, jual bata press |
 | /kuat-tekan-bata-merah/ | kuat tekan bata merah, bata merah sni |
 | /ciri-bata-merah-berkualitas/ | ciri bata merah berkualitas |
 | /cara-pasang-bata-merah/ | cara pasang bata merah |
@@ -96,7 +118,8 @@ mendatangkan pengunjung.
 | /apa-itu-bata-merah/ | apa itu bata merah |
 | /batu-bata-dan-bata-merah-istilah/ | istilah bata merah (halaman lama, terbit sebelum larangan kata "batu") |
 | /sejarah-singkat-bata-merah/ | sejarah bata merah |
-| /bata-merah-leuwiliang/ | bata merah leuwiliang, pabrik bata merah leuwiliang |
+| /bata-merah-leuwiliang/ | pabrik bata merah leuwiliang, pabrik bata merah bogor, pabrik bata merah terdekat |
+| /jual-bata-merah-dekat-saya/ | jual bata merah dekat saya, bata merah terdekat |
 | /cara-memilih-pabrik-bata-merah-bogor/ | cara memilih pabrik bata merah |
 | /cara-membeli-bata-merah-dari-pabrik/ | beli bata merah langsung dari pabrik |
 | /untung-rugi-beli-bata-dari-pabrik/ | untung rugi beli bata dari pabrik |
