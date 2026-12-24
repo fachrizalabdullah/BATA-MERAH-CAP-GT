@@ -25,7 +25,7 @@ Satu kelompok kata kunci punya satu halaman utama. Artikel lain mendukung halama
 | --- | --- | --- |
 | Beli di Bogor | jual bata merah di bogor, jual bata merah bogor | / (beranda) |
 | Beli di Bogor | bata merah di bogor, bata merah bogor, produsen bata merah bogor | /bata-merah-bogor/ |
-| Cari yang dekat | bata merah terdekat, jual bata merah terdekat, toko bata merah terdekat, jual bata merah dekat saya | /jual-bata-merah-dekat-saya/ |
+| Cari yang dekat | bata merah terdekat, jual bata merah terdekat, jual bata merah dekat saya | /jual-bata-merah-dekat-saya/ |
 | Cari pabrik | pabrik bata merah terdekat, pabrik bata merah bogor, pabrik bata merah leuwiliang | /bata-merah-leuwiliang/ |
 | Produk | bata merah press, bata press, bata press merah, jual bata press | /bata-merah-press/ |
 | Harga | harga bata merah bogor, harga bata merah per biji | /harga-bata-merah-bogor/ |

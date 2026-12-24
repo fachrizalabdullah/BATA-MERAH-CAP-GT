@@ -26,7 +26,9 @@ SITE = "site"
 BASE = "https://batamerahcapgt.pages.dev"
 TPL_SLUG = "ciri-bata-merah-berkualitas"
 MAX_BACA_JUGA = 8  # batas tautan "Baca juga" per halaman lama
-CLOSE = ('<p>Butuh bata untuk proyek Anda? Lihat <a href="../harga-bata-merah-bogor/">harga bata merah terbaru</a> '
+CLOSE = ('<p>Butuh bata untuk proyek Anda? Lihat <a href="../harga-bata-merah-bogor/">harga bata merah terbaru</a>, '
+         'kenali <a href="../bata-merah-press/">bata merah press</a>, beli langsung dari '
+         '<a href="../bata-merah-leuwiliang/">pabrik bata merah di Leuwiliang</a>, '
          'atau hitung dulu dengan <a href="../#hitung">kalkulator bata</a>.</p>')
 LD = re.compile(r'<script type="application/ld\+json">([\s\S]*?)</script>\n?')
 
