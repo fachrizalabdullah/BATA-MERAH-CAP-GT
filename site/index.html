@@ -277,6 +277,17 @@
   @media (max-width:1024px){.guide-grid{grid-template-columns:repeat(2,1fr)}}
   @media (max-width:760px){.guides{padding:96px 0}.guide-grid,.more-grid{grid-template-columns:1fr}.more{margin-top:60px}.more-grid{row-gap:44px}}
 
+  /* ulasan */
+  .reviews{padding:0 0 140px}
+  .review-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:0 48px}
+  .review{grid-column:span 2;border-top:1px solid var(--ink);padding:26px 0 44px;display:flex;flex-direction:column;gap:22px;justify-content:space-between}
+  .review:nth-child(n+4){grid-column:span 3}
+  .review blockquote{font-family:var(--serif);font-size:25px;line-height:1.35}
+  .review figcaption{font-size:14px;color:var(--stone);line-height:1.6}
+  .review figcaption b{display:block;font-weight:500;color:var(--ink)}
+  @media (max-width:1024px){.review-grid{grid-template-columns:1fr 1fr}.review,.review:nth-child(n+4){grid-column:auto}}
+  @media (max-width:760px){.reviews{padding-bottom:96px}.review-grid{grid-template-columns:1fr}.review{padding-bottom:32px}}
+
   /* ---------- RESPONSIVE ---------- */
   @media (max-width:1024px){
     .about-grid,.product-grid,.pricing-grid,.calc-grid,.contact-grid,.faq-grid,.map{grid-template-columns:1fr;gap:56px}
@@ -658,6 +669,27 @@
       </div>
     </div>
     <p style="margin-top:44px"><a class="link" href="panduan/">Semua panduan <span class="arrow">→</span></a></p>
+  </div>
+</section>
+
+<!-- ULASAN -->
+<section class="reviews" id="ulasan">
+  <div class="wrap">
+    <div class="process-head rv">
+      <div>
+        <span class="kicker">Ulasan</span>
+        <h2>Kata <em>pembeli.</em></h2>
+      </div>
+      <p class="lead">Dikutip dari ulasan Bata Merah Cap GT di Google Maps.</p>
+    </div>
+    <div class="review-grid">
+      <figure class="review rv"><blockquote>“pengiriman sesuai waktu, jadi proyek saya tidak terbengkalai”</blockquote><figcaption><b>balad indonesia</b>Desember 2026</figcaption></figure>
+      <figure class="review rv"><blockquote>“volume sesuai pengiriman tanpa kurang sedikitpun”</blockquote><figcaption><b>Taro Tara</b>Desember 2026</figcaption></figure>
+      <figure class="review rv"><blockquote>“Batanya sangat bagus kualitasnya”</blockquote><figcaption><b>faira yasmin</b>Januari 2022</figcaption></figure>
+      <figure class="review rv"><blockquote>“batanya bagus terima kasih bu, nanti order lagi kalo butuh bata”</blockquote><figcaption><b>Hijau Rambut</b>Desember 2026</figcaption></figure>
+      <figure class="review rv"><blockquote>“Keahlian stafnya terlihat jelas, dan perhatian mereka pada detail tercermin pada hasil akhirnya.”</blockquote><figcaption><b>Farah Abdullah</b>Maret 2024, kutipan, diterjemahkan dari bahasa Inggris</figcaption></figure>
+    </div>
+    <p><a class="link" href="https://share.google/l0cRabN0wd1iY2Ja8" target="_blank" rel="noopener">Lihat semua ulasan di Google <span class="arrow">→</span></a></p>
   </div>
 </section>
 
